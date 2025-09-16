@@ -1,0 +1,40 @@
+:root {
+  --dark-color: #181e1e;
+  --color-red: #e63946;
+  --color-yellow: #ffca28;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.wrapper {
+  margin: 0 auto;
+  max-width: 1024px;
+}
+
+.black {
+  background: #000;
+}
+
+section {
+  color: #fff;
+  padding: 80px 0;
+}
+
+section h2 {
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 48px;
+}
+
+section .content-container {
+  display: flex;
+}

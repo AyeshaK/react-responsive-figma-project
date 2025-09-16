@@ -1,0 +1,47 @@
+header {
+  min-height: 100vh;
+  background: url(../../assets/Hero-image.png);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+}
+
+header .wrapper {
+  position: relative;
+  min-height: 100vh;
+}
+
+header .cta {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 450px;
+  background: rgba(0, 0, 0, 0.5);
+  border-width: 4px 4px 0px 4px;
+  border-style: solid;
+  border-color: #ffffff;
+  backdrop-filter: blur(25px);
+  border-radius: 20px 20px 0 0;
+  padding: 40px 50px;
+}
+
+header .cta .course-name {
+  font-weight: 800;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+header .cta h1 {
+  font-family: "Alegreya";
+  font-weight: 700;
+  font-size: 40px;
+  color: #ffffff;
+  line-height: 140%;
+}
+
+header .cta .demo-btn {
+  background-color: var(--color-red);
+  padding: 10px 32px;
+  color: #ffffff;
+  border-radius: 10px;
+}
